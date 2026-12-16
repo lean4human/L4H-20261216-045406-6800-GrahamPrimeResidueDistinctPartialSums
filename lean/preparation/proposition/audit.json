@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "素数二也进入目标。此时非零剩余类只有一个，空集与单元素集均可处理。",
+      "clause": "en-prime",
+      "conclusion": "量词要求对每个素数都能处理后续的合格集合，所以充分大素数的结论只覆盖其中一段。",
+      "definitions": "素数条件使用自然数的素性谓词，模运算使用该素数作为剩余类的模数。",
+      "dependencies": "自然数的素性谓词和模剩余类在同一 Mathlib 导入中使用，声明未调用文献中的渐近定理。",
+      "hypotheses": "素性是原题对模数的唯一算术假设，冻结目标没有规定更高的下界。",
+      "nonvacuity": "素数二和素数五都满足此前提，而每个模数下还要检查各个合格集合。",
+      "quantifiers": "外层对所有自然数取全称量化，后续命题在每个素数处分别成立才满足目标。",
+      "scope_and_credit": "英文对应条款与 Graham 第 10 题和一九八〇年书档第 95 页的素数范围一致。对一般有限群的推广另有文献。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "空集和单元素集均合格。模五时由一和四组成的集合也合格，尽管总和为零。",
+      "clause": "en-nonzero-set",
+      "conclusion": "每个合格有限集都进入其后的存在性目标。集合大小由该集合决定。",
+      "definitions": "有限集表示由不同剩余类组成的集合，成员关系在模该素数的剩余类类型中解释。",
+      "dependencies": "条件只用 Mathlib 的有限集成员关系与模剩余类的零元素，后续以同一剩余类类型求和。",
+      "hypotheses": "排除的是集合中的零剩余类。集合的元素互异由有限集表示，原稿无非空假设。",
+      "nonvacuity": "模五时由一和四组成的集合满足零不属于集合的假设，故量词覆盖零总和的实例。",
+      "quantifiers": "固定一个素数后，对该模数下每个有限集合量化，并在零不属于它的条件下要求排列。",
+      "scope_and_credit": "英文对应条款两处原文均要求不同的非零剩余类，对应题库的数论、加法组合学和埃尔德什问题标签。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "空集合的见证只能是空列表，单元素集合的见证也只有由该元素组成的列表。",
+      "clause": "en-rearrangement",
+      "conclusion": "见证的长度等于集合的基数。这个见证还须同时满足后续的部分和条件。",
+      "definitions": "列表无重复与列表转成的有限集等于给定集，两项合在一起刻画每个元素恰出现一次。",
+      "dependencies": "使用 Mathlib 的列表无重复谓词及列表到有限集的转换来表达同一集合的重排。",
+      "hypotheses": "列表在原集合对应的模剩余类类型中取值，且由集合相等式约束其元素范围。",
+      "nonvacuity": "重复列出元素会违反无重复条件。漏掉任意元素则会违反转换后的集合相等条件。",
+      "quantifiers": "对每个满足假设的集合，存在一条可随集合和模数变化的列表，作为该集合的排列。",
+      "scope_and_credit": "英文对应条款Graham 第 10 题及书档第 95 页都要求重排给定元素。这里的列表构造与固定 Formal Conjectures 的定义一致。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "模五时顺次排列一和四得到部分和一与零。空列表没有下标，单项列表只产生一个部分和。",
+      "clause": "en-partial-sums",
+      "conclusion": "若两个前缀的和在该模数下相等，则两下标相等。这等价于不同下标处的和两两不同。",
+      "definitions": "取列表前若干项再在模剩余类中求和，所得正是题面按下标定义的部分和。",
+      "dependencies": "使用 Mathlib 的有限集闭区间、列表前缀截取及模剩余类中的求和，足以表达原题判据。",
+      "hypotheses": "两个下标都属于从一到列表长度的闭区间。空前缀被排除，各项和可以取零。",
+      "nonvacuity": "模五时顺次排列一、二、三的第一和第三个部分和相同，该排列因此不合格。",
+      "quantifiers": "对从一到排列长度的每一对下标量化。排列长度等于集合大小，末位也参与比较。",
+      "scope_and_credit": "英文对应条款Graham 一九七一年第 10 题明定前缀从第一项起。所核后续引文给出范围结果或命题登记。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "素数二也进入目标。此时非零剩余类只有一个，空集与单元素集均可处理。",
+      "clause": "zh-prime",
+      "conclusion": "量词要求对每个素数都能处理后续的合格集合，所以充分大素数的结论只覆盖其中一段。",
+      "definitions": "素数条件使用自然数的素性谓词，模运算使用该素数作为剩余类的模数。",
+      "dependencies": "自然数的素性谓词和模剩余类在同一 Mathlib 导入中使用，声明未调用文献中的渐近定理。",
+      "hypotheses": "素性是原题对模数的唯一算术假设，冻结目标没有规定更高的下界。",
+      "nonvacuity": "素数二和素数五都满足此前提，而每个模数下还要检查各个合格集合。",
+      "quantifiers": "外层对所有自然数取全称量化，后续命题在每个素数处分别成立才满足目标。",
+      "scope_and_credit": "中文对应条款与 Graham 第 10 题和一九八〇年书档第 95 页的素数范围一致。对一般有限群的推广另有文献。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "空集和单元素集均合格。模五时由一和四组成的集合也合格，尽管总和为零。",
+      "clause": "zh-nonzero-set",
+      "conclusion": "每个合格有限集都进入其后的存在性目标。集合大小由该集合决定。",
+      "definitions": "有限集表示由不同剩余类组成的集合，成员关系在模该素数的剩余类类型中解释。",
+      "dependencies": "条件只用 Mathlib 的有限集成员关系与模剩余类的零元素，后续以同一剩余类类型求和。",
+      "hypotheses": "排除的是集合中的零剩余类。集合的元素互异由有限集表示，原稿无非空假设。",
+      "nonvacuity": "模五时由一和四组成的集合满足零不属于集合的假设，故量词覆盖零总和的实例。",
+      "quantifiers": "固定一个素数后，对该模数下每个有限集合量化，并在零不属于它的条件下要求排列。",
+      "scope_and_credit": "中文对应条款两处原文均要求不同的非零剩余类，对应题库的数论、加法组合学和埃尔德什问题标签。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "空集合的见证只能是空列表，单元素集合的见证也只有由该元素组成的列表。",
+      "clause": "zh-rearrangement",
+      "conclusion": "见证的长度等于集合的基数。这个见证还须同时满足后续的部分和条件。",
+      "definitions": "列表无重复与列表转成的有限集等于给定集，两项合在一起刻画每个元素恰出现一次。",
+      "dependencies": "使用 Mathlib 的列表无重复谓词及列表到有限集的转换来表达同一集合的重排。",
+      "hypotheses": "列表在原集合对应的模剩余类类型中取值，且由集合相等式约束其元素范围。",
+      "nonvacuity": "重复列出元素会违反无重复条件。漏掉任意元素则会违反转换后的集合相等条件。",
+      "quantifiers": "对每个满足假设的集合，存在一条可随集合和模数变化的列表，作为该集合的排列。",
+      "scope_and_credit": "中文对应条款Graham 第 10 题及书档第 95 页都要求重排给定元素。这里的列表构造与固定 Formal Conjectures 的定义一致。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "模五时顺次排列一和四得到部分和一与零。空列表没有下标，单项列表只产生一个部分和。",
+      "clause": "zh-partial-sums",
+      "conclusion": "若两个前缀的和在该模数下相等，则两下标相等。这等价于不同下标处的和两两不同。",
+      "definitions": "取列表前若干项再在模剩余类中求和，所得正是题面按下标定义的部分和。",
+      "dependencies": "使用 Mathlib 的有限集闭区间、列表前缀截取及模剩余类中的求和，足以表达原题判据。",
+      "hypotheses": "两个下标都属于从一到列表长度的闭区间。空前缀被排除，各项和可以取零。",
+      "nonvacuity": "模五时顺次排列一、二、三的第一和第三个部分和相同，该排列因此不合格。",
+      "quantifiers": "对从一到排列长度的每一对下标量化。排列长度等于集合大小，末位也参与比较。",
+      "scope_and_credit": "中文对应条款Graham 一九七一年第 10 题明定前缀从第一项起。所核后续引文给出范围结果或命题登记。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5ccd564750ccaf2a5fd8fc62e8552f5a900e71f336a7ad4e4b2073891bc10e30",
+  "repository": "lean4human/L4H-20261216-045406-6800-GrahamPrimeResidueDistinctPartialSums",
+  "reviewer_operation": "site-review-3Z3kMcqUibslZyn_LgMXY5qpW1Rudqg3fFRhUuE4PZE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "独立对读作者书档 PDF 第 91 页所对应的印刷第 95 页及 Graham 原稿 PDF 第 15 页所对应的印刷第 36 页第 10 题。第 95 页的原问以 An old question of Graham 起首，原稿明写不同非零剩余类和从一开始的前缀长度。两处均为任意素数、任意合格集合及存在重排的同一命题。空集情形自然成立。中英冻结题名、题面、出处及假设与同版管理记录逐字一致。两语种题面和假设共 22 处公式均用站点同版 KaTeX 解析并检查了输出。现有引文覆盖原问、相关部分结果及上游形式命题。",
+  "source_digest": "b31f0599532297b25c6f126290faffd1eee5c235ec879e15df045ecb590ce7bc",
+  "target_id": "proposition"
+}
