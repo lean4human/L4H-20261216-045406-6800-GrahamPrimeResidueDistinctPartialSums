@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "b331bbe67844d36ef012d6c6be684c4e894e6495aa4172fe2cc60dbd25fc0846",
-      "source": {
-        "revision": "a421c1c2619b0f071c1c4e2b4694c3731992f3f5",
-        "path": "README.md",
-        "sha256": "b31f0599532297b25c6f126290faffd1eee5c235ec879e15df045ecb590ce7bc",
-        "authors": [
-          "Ronald L. Graham"
-        ],
-        "locator": "Erdős and Graham, 1980, printed page 95, paragraph beginning “An old question of Graham”. Graham, 1971, printed page 36, Problem 10.",
-        "prior_credit": "Ronald L. Graham posed the conjecture in 1971. Paul Erdős and Ronald Graham restated it in their 1980 monograph. Pham and Sauermann, together with earlier work, established it for sufficiently large primes. Costa, Della Fiore, Fontana and Vena treat sets of at most twenty elements, and Kuang and Wang treat sufficiently large sets in finite groups."
-      },
       "reading": {
         "en": {
           "statement": "Can every such $A$ be ordered as $a_1,\\ldots,a_t$, using each element exactly once, so that the partial sums\n\\[\ns_m=\\sum_{k=1}^{m}a_k\\qquad (1\\le m\\le t)\n\\]\nare pairwise distinct modulo $p$? The comparison uses only the displayed nonempty prefixes. A prefix sum, including the total sum, may equal $0$. For $A=\\varnothing$, the empty ordering satisfies the condition.",
@@ -35,7 +23,43 @@
           "title": "格雷厄姆关于模素数的部分和互异重排猜想",
           "value": "精确的形式命题让读者可以逐项比较已知结果所覆盖的集合大小和素数范围，并明确总和为零时应比较哪些部分和。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "空集取空排列。模二的非空集合只有一个元素。模五排列一和四的两个部分和为一和零，仍满足条件。",
+        "correspondence": {
+          "conclusion": "每个合格集合都有一种恰用各元素一次的顺序，使不同正长度前缀在该素数模数下的和两两不同。",
+          "correspondence": "Lean 中外层依次量化素数与有限集，存在列表由无重复及有限集相等约束。正长度区间中的两个前缀和若相等，则下标相等。",
+          "definitions": "有限集记录不同的剩余类。排列的列表长度等于其元素个数。部分和是从排列首项起按模数相加。",
+          "hypotheses": "模数为任意素数，集合中的元素为该模数下的非零剩余类，集合可以为空并可有零总和。",
+          "reviewer": "site-review-3Z3kMcqUibslZyn_LgMXY5qpW1Rudqg3fFRhUuE4PZE",
+          "scope": "只覆盖 Erdős Problems 第 475 题所载的素数模数命题。已知充分大素数及若干集合大小的结果是这个全称命题的部分范围。",
+          "source_statement": "Graham 一九七一年印刷第 36 页第 10 题明确给出素数、不同非零剩余类及正长度下标。与 Erdős 和 Graham 一九八〇年专著印刷第 95 页的重述一致。"
+        },
+        "dependencies": "固定源文件只导入 Mathlib，命题使用素性、模剩余类、有限集与列表的基本定义。本次按源码静态核对。",
+        "domains": "模数在自然数中取素数。集合和见证列表的元素都在同一模剩余类类型中。前缀下标是自然数。",
+        "evidence": {
+          "audit_sha256": "01b37c753ced6c516aee152715e83215e61a12786ec24bfdd74bef9a6401af7b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5ccd564750ccaf2a5fd8fc62e8552f5a900e71f336a7ad4e4b2073891bc10e30"
+        },
+        "nonvacuity": "模五的集合一、二、三满足假设。按一、二、三的顺序有重复的部分和，按二、一、三的顺序则可避免。",
+        "preparer": "site-publication-a421c1c2619b0f071c1c4e2b4694c3731992f3f5",
+        "reviewer": "site-review-3Z3kMcqUibslZyn_LgMXY5qpW1Rudqg3fFRhUuE4PZE",
+        "source_sha256": "b31f0599532297b25c6f126290faffd1eee5c235ec879e15df045ecb590ce7bc",
+        "target_digest": "b331bbe67844d36ef012d6c6be684c4e894e6495aa4172fe2cc60dbd25fc0846"
+      },
+      "source": {
+        "authors": [
+          "Ronald L. Graham"
+        ],
+        "locator": "Erdős and Graham, 1980, printed page 95, paragraph beginning “An old question of Graham”. Graham, 1971, printed page 36, Problem 10.",
+        "path": "README.md",
+        "prior_credit": "Ronald L. Graham posed the conjecture in 1971. Paul Erdős and Ronald Graham restated it in their 1980 monograph. Pham and Sauermann, together with earlier work, established it for sufficiently large primes. Costa, Della Fiore, Fontana and Vena treat sets of at most twenty elements, and Kuang and Wang treat sufficiently large sets in finite groups.",
+        "revision": "a421c1c2619b0f071c1c4e2b4694c3731992f3f5",
+        "sha256": "b31f0599532297b25c6f126290faffd1eee5c235ec879e15df045ecb590ce7bc"
+      },
+      "state": "ready",
+      "target_digest": "b331bbe67844d36ef012d6c6be684c4e894e6495aa4172fe2cc60dbd25fc0846"
     }
   }
 }
