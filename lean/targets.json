@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-045406-6800-GrahamPrimeResidueDistinctPartialSums",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b331bbe67844d36ef012d6c6be684c4e894e6495aa4172fe2cc60dbd25fc0846",
+      "source": {
+        "revision": "81b8782a2e07cc3b43e8b08e9566309218429570",
+        "path": "README.md",
+        "sha256": "89a652a6abfea31df280ed0074e3ba7a7059555736339f14851d1c80e79beb64",
+        "authors": [
+          "Ronald L. Graham"
+        ],
+        "locator": "Erdős and Graham, 1980, printed page 95, paragraph beginning “An old question of Graham”. Graham, 1971, printed page 36, Problem 10.",
+        "prior_credit": "Ronald L. Graham posed the conjecture in 1971. Paul Erdős and Ronald Graham restated it in their 1980 monograph. Pham and Sauermann, together with earlier work, established it for sufficiently large primes. Costa, Della Fiore, Fontana and Vena treat sets of at most twenty elements, and Kuang and Wang treat sufficiently large sets in finite groups."
+      },
+      "reading": {
+        "en": {
+          "statement": "Can every such $A$ be ordered as $a_1,\\ldots,a_t$, using each element exactly once, so that the partial sums\n\\[\ns_m=\\sum_{k=1}^{m}a_k\\qquad (1\\le m\\le t)\n\\]\nare pairwise distinct modulo $p$? The comparison uses only the displayed nonempty prefixes. A prefix sum, including the total sum, may equal $0$. For $A=\\varnothing$, the empty ordering satisfies the condition.",
+          "title": "Graham’s rearrangement conjecture for distinct partial sums modulo a prime",
+          "value": "An exact formal statement ties together the known results for particular set sizes and primes. It also fixes the indexing convention needed when the total sum is zero."
+        },
+        "zh": {
+          "statement": "能否总将 $A$ 的元素各用一次，排成 $a_1,\\ldots,a_t$，使部分和\n\\[\ns_m=\\sum_{k=1}^{m}a_k\\qquad (1\\le m\\le t)\n\\]\n在模 $p$ 意义下两两不同？只比较所列非空前缀的和。部分和允许等于 $0$，其中也包括总和。若 $A=\\varnothing$，空排列满足条件。",
+          "title": "格雷厄姆关于模素数的部分和互异重排猜想",
+          "value": "精确的形式命题让读者可以逐项比较已知结果所覆盖的集合大小和素数范围，并明确总和为零时应比较哪些部分和。"
+        }
+      }
+    }
+  }
 }
